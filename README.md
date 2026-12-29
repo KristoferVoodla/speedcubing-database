@@ -2,7 +2,9 @@
 
 A relational PostgreSQL database for managing speedcubing competitions, competitor participation, individual attempts, and round results.
 
-Developed as a two-person academic project at the University of Tartu. This repository restores the SQL from the original project documentation and adds a synthetic demonstration dataset and a setup guide.
+Developed as a two-person academic project at the University of Tartu. This repository restores the SQL from the original project documentation and adds a synthetic demonstration dataset and a setup guide.    
+
+The original project documentation was written in Estonian and has been translated into English and revised with the assistance of AI.  
 
 ## Features
 
