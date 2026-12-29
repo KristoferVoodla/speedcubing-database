@@ -57,7 +57,7 @@ docs/
 
 ## Scope and limitations
 
-This is an academic prototype, not an official World Cube Association results system. The original SQL logic has been retained; limitations around attempt validation and incomplete or invalid status combinations are documented in the design notes. The new demo dataset was added for reproducibility. The restored SQL and demo have not yet been executed against a live PostgreSQL instance in this workspace.
+This is an academic prototype, not an official World Cube Association results system. The original SQL logic has been retained; limitations around attempt validation and incomplete or invalid status combinations are documented in the design notes. The new demo dataset was added for reproducibility. The database setup and demonstration queries were successfully tested on PostgreSQL 18.7. Two independent database installations produced identical results.
 
 ## Authors
 
